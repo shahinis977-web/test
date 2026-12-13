@@ -1,0 +1,16 @@
+{
+  "isUpdate": true,
+  "versionCode": 2634214,
+  "version": "1.2026.342",
+  "versionTitle": "Latest:",
+  "title": "New Version Arrived",
+  "buttonText": "Download",
+  "closeButtonText": "Later",
+  "showCloseButton": true,
+  "updateUrl": "https://yourserver.com/app.apk",
+  "description": [
+    "নতুন ভার্সনে আরও ভালো পারফরম্যান্স ও স্থিতিশীলতা যোগ করা হয়েছে।",
+    "অফলাইন মোডের cache এখন শুধু নতুন update এলে save হবে।",
+    "Update বাটনে ক্লিক করে সর্বশেষ ভার্সনটি ডাউনলোড করুন।"
+  ]
+}
